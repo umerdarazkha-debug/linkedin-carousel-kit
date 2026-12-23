@@ -84,6 +84,10 @@ If it prints `all slides fit`, you're done. If not, shorten the line it names.
 - Font: [Inter](https://github.com/rsms/inter) by Rasmus Andersson, SIL Open Font License 1.1 (see `assets/fonts/OFL.txt`).
 - Rendering: [Puppeteer](https://pptr.dev).
 
+## Who made this
+
+Built by [Umer Daraz Khan](https://umerdarazkha-debug.github.io/), an SEO and AI search consultant. More free tools are on [my site](https://umerdarazkha-debug.github.io/#tools).
+
 ## License
 
 MIT for the code and template (see `LICENSE`). The Inter font files keep their own OFL licence.
